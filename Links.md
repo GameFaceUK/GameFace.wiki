@@ -7,3 +7,5 @@ https://docs.microsoft.com/en-us/ef/core/providers/sqlite/
     "portable-net45+win8"
   ]
 }
+
+https://github.com/marlonreid/gameface
