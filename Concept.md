@@ -8,9 +8,9 @@ Rewards are also able to be achieved. This is by completing tasks within a time 
 
 ## Example ##
 
-**Task**- Jumping on enemies - _Earns 10xp_
-**Achievement** - Enemy trampler - Earned by jumping on 10 enemies
-**Reward** - Stomping Boots - Cost 200xp
-**Time Window** - 1hr
+* **Task**- Jumping on enemies - _Earns 10xp_
+* **Achievement** - Enemy trampler - Earned by jumping on 10 enemies
+* **Reward** - Stomping Boots - Cost 200xp
+* **Time Window** - 1hr
 
 Of course trampling on enemies is only a small part of everyone's day, there are of course many more tasks that you might want to assign xp and achievements to so GameFace is configurable. It will also allow you to compete against your buddies and see who reigns supreme!
