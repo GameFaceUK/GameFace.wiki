@@ -8,7 +8,7 @@ Rewards are also able to be achieved. This is by completing tasks within a time 
 
 ## Example ##
 
-**Task **- Jumping on enemies - _Earns 10xp_
+**Task**- Jumping on enemies - _Earns 10xp_
 **Achievement** - Enemy trampler - Earned by jumping on 10 enemies
 **Reward** - Stomping Boots - Cost 200xp
 **Time Window** - 1hr
